@@ -1,11 +1,11 @@
 Installing on Ubuntu linux
 
-`#!/bin/bash
-# installing ESMF on Ubuntu Linux
-# pre-req : gfortran, netcdf, openmpi, python3
-# first mkdir /opt/esmf/7.0.0 and chown to yourself
-# you also need a copy of esmf_7_0_0_src.tar
-# Raphael Dussin, July 2016
+    #!/bin/bash
+    # installing ESMF on Ubuntu Linux
+    # pre-req : gfortran, netcdf, openmpi, python3
+    # first mkdir /opt/esmf/7.0.0 and chown to yourself
+    # you also need a copy of esmf_7_0_0_src.tar
+    # Raphael Dussin, July 2016
 
 PYTHONBIN=/opt/Anaconda3/4.1.1/bin/
 CUSTOMINSTALLDIR=/opt/esmf/7.0.0
@@ -31,5 +31,5 @@ make install
 cd ..
 git clone https://github.com/raphaeldussin/ESMPy3.git ESMPy3
 cd ESMPy3
-$PYTHONBIN/python setup.py build --ESMFMKFILE=$CUSTOMINSTALLDIR/lib/libO/Linux.gfortran.64.openmpi.default/esmf.mk install`
+$PYTHONBIN/python setup.py build --ESMFMKFILE=$CUSTOMINSTALLDIR/lib/libO/Linux.gfortran.64.openmpi.default/esmf.mk install
 Have fun
