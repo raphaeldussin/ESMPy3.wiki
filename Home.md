@@ -31,7 +31,5 @@ make install
 cd ..
 git clone https://github.com/raphaeldussin/ESMPy3.git ESMPy3
 cd ESMPy3
-$PYTHONBIN/python setup.py build --ESMFMKFILE=$CUSTOMINSTALLDIR/lib/libO/Linux.gfortran.64.openmpi.default/esmf.mk install
-
-`
+$PYTHONBIN/python setup.py build --ESMFMKFILE=$CUSTOMINSTALLDIR/lib/libO/Linux.gfortran.64.openmpi.default/esmf.mk install`
 Have fun
